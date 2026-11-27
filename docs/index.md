@@ -22,7 +22,7 @@ Unsent Outbox records expire five days after creation. Expiry is checked when yo
 
 You can delete individual records in Outbox, clear the Outbox in Settings → Retention Policy, or remove your profile and settings under Settings → Reset app data. You can stop sharing by cancelling a draft before sending it, disable the optional workflow in Power Automate, and withdraw camera access in iOS Settings. Deleting data in ConnectAFTER does not delete email drafts, sent messages, Microsoft To Do tasks, original Photos images, backups or copies held by recipients.
 Support and privacy requests
-If you email us, we use your email address and the information you provide to respond and resolve your enquiry. We handle support correspondence under UK laws and retain it for the minimum period required. Please avoid including contact records, meeting notes or photographs in support requests unless they are needed to resolve the issue.
+If you email us for support, we use your email address and the information you provide to respond and resolve your enquiry. Our lawful basis is our legitimate interest in providing support for ConnectAFTER. We delete routine support correspondence within 90 days after the enquiry is resolved. You can object to this use of your information by contacting us at the privacy email address listed above.
 
 To ask about your information, exercise an applicable privacy right or request deletion of information we hold, contact ja.strong@icloud.com. If your request concerns information held in a work mailbox or Microsoft To Do, contact the organisation that manages that account. You can also complain to your applicable data protection authority. In the UK, that is the Information Commissioner’s Office.
 Changes to this policy
