@@ -29,11 +29,11 @@ Use an approved work account and follow your organisation’s policies for handl
 
 Apple processes Pro purchases, offer-code redemptions and restoration through the App Store. ConnectAFTER uses StoreKit to check the Apple-verified Pro entitlement and display membership status. Apple handles payment details.
 
-The standard App Store build can display a built-in Pro promotion. Displaying that promotion does not send information to an advertising service. Production Google ads are disabled.
+ConnectAFTER Standard can show a built-in Pro promotion or a non-personalised Google banner on Capture, Meeting, Outbox and Settings. Home and Pro are ad-free. Displaying the built-in promotion does not send information to an advertising service.
 
-In development builds, Standard members can choose to enable Google test banners. Google’s User Messaging Platform processes consent choices and may use your IP address to determine which message applies. When test ads are allowed, Google Mobile Ads may process IP-derived approximate location, device identifiers, diagnostic and performance data, and ad interactions for ad delivery, measurement and fraud prevention. These ad requests are configured as non-personalised. ConnectAFTER does not send your LinkedIn details, work email, profile, contact records, meeting records or Outbox content to Google.
+Google’s User Messaging Platform processes consent choices and may use your IP address to determine which message applies. When Google ads are permitted, Google Mobile Ads may process IP-derived approximate location, device identifiers, diagnostic and performance data, and ad interactions for ad delivery, measurement and fraud prevention. These ad requests are configured as non-personalised. ConnectAFTER does not send your LinkedIn details, work email, profile, contact records, meeting records or Outbox content to Google.
 
-Test ads are optional. You can turn them off under **Settings → Test advertising** or use **Advertising privacy options** when available. Declining or withdrawing consent leaves every networking feature available. Verified Pro removes test ads and the built-in promotion. For information about Google’s handling of data it receives, see [Google’s privacy policy](https://policies.google.com/privacy).
+You can change your consent under **Settings → Advertising → Advertising privacy options** when available. Where consent is required, Google banners are shown only when consent allows them. Declining or withdrawing consent leaves every networking feature available. Verified Pro removes Google banners and the built-in promotion. For information about Google’s handling of data it receives, see [Google’s privacy policy](https://policies.google.com/privacy).
 
 ## Retention, deletion and choices
 
